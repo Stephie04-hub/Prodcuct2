@@ -1,2 +1,46 @@
-*{ 
-  margin: 0;
+@import url('https://fonts.googleapis.com/css2?family=Sancreek&display=swap');
+*{
+  margin: O;
+
+font-family: "Sancreek", sans-serif;
+font-weight: 400;
+font-style: normal;
+}
+h1{
+  font-family: Sancreek, sans-serif;
+  text-align: center;
+  border-bottom: dotted teal;
+}
+h1:hover{
+  box-shadow: 5px 5px 5px green;
+}
+main{
+max-width: 500px
+margin: auto;
+}
+figure{
+max-width: 400px;
+margin: auto;
+background-color: teal;
+border: 10px #OO6064;
+}
+ img{
+max-width: 100%
+}
+
+figcaption{
+  padding: 1em;
+  color: brown;
+ font-size: small;
+  font-style: bold;
+  border: double white;
+}
+body{
+background: #4DB6AC;
+}
+ul li {
+  font-weight: bold;
+  background-color: pink;
+  ;
+  
+  }
